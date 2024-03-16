@@ -1,4 +1,4 @@
-$$\Huge{\text{¡Bienvenido a la wiki de LucidTypist-s-15ARH05-Linux-Guide !}}$$
+$$\Huge{\text{¡Bienvenido a la wiki de LucidTypist-s-15ARH05-Linux-Guide!}}$$
 
 $$\textit{Una guía unificada de instalación y trucos usado para instalar Linux en el portatil Lenovo legion 5 (15ARH05)}$$
 
