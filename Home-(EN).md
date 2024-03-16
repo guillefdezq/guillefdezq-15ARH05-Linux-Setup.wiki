@@ -1,5 +1,7 @@
-# Welcome to the LucidTypist-s-15ARH05-Linux-Guide wiki!
-*A unified Setup Guide and tricks used for installing Linux over Lenovo Legion 5 laptop (15ARH05)*
+$$\Huge{\text{Welcome to the LucidTypist-s-15ARH05-Linux-Guide wiki!}}$$
+
+$$\textit{A unified Setup Guide and tricks used for installing Linux over Lenovo Legion 5 laptop (15ARH05)}$$
+
 
 ## A little notice
 - This repo is being written using several guides over GitHub and other Wikis. References will be added for more information.
