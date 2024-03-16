@@ -35,18 +35,22 @@ Just make use of the image they provide with the Nvidia edition.
 
 ## Fedora
 Ensure you are using the latest Linux kernel by putting in the following command and rebooting:
-````bash
+```bash
 sudo dnf update -y # and reboot if you are not on the latest kernel
 ```
+
 Now, open two terminals. In the first one insert the following to install the drivers:
-````bash
+```bash
 sudo dnf install akmod-nvidia # rhel/centos users can use kmod-nvidia instead
 sudo dnf install xorg-x11-drv-nvidia-cuda #optional for cuda/nvdec/nvenc support
 ```
+
 And in the second one insert the following to reboot when the installation is finished successfully:
-```
+
+```bash
 watch -g modinfo -F version nvidia; sleep 10; reboot
 ```
+
 > 🛂 See the [original documentation](https://rpmfusion.org/Howto/NVIDIA#Current_GeForce.2FQuadro.2FTesla) for the reason for typing all these commands.
 
 ## Arch Linux 🚨
