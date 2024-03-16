@@ -17,6 +17,7 @@ $$\textit{A unified Setup Guide and tricks used for installing Linux over Lenovo
   - a 🛂 passport control emoji means that the docs should be revised.
   - a 🚨 police car light emoji means that the information could be inaccurate or needs revision.
 - I will try make to get a smile whilst doing all this process.
+- Please [open threads in the issues section by clicking here](https://github.com/lucidtyper/LucidTypist-s-15ARH05-Linux-Guide/issues/new) if you find any problems, typos, have suggestions, or want to discuss/debate anything you want.
 
 # Let's get down to it
 If you're reading this post, I'm pretty sure you have some experience using computers, so I understand that there's no need for me to explain how to put a Linux system image on a flash drive and install it on a computer. The installation procedure is the same as on a regular computer, although it is recommended that you boot the computer and install it using the "hybrid mode" for the graphical resources; in "discrete mode" it will work as well, but it is very likely that when you finish the installation you will be missing drivers for the integrated graphics card. Also disable secure boot and fast boot if you also use Windows and want to look at its partitions from Linux.
