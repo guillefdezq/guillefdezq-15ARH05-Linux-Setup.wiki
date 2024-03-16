@@ -22,6 +22,38 @@ Si estás leyendo esta publicación, estoy casi seguro que tienes experiencia ut
 
 # ¿Por qué el vídeo de la pantalla externa está convulsionando?
 > 📝 Hace falta instalar los controladores que dan envidia.
+Hasta que no se instalan los controladores envidiosos, la pantalla va a hacer cosas raras. Te recomiendo que instales los controladores no libres. Voy a mostrar cómo se instalan en los sistemas que suelo utilizar:
+
+## Ubuntu 🚨
+Si la memoria no me falla, se tiene que hacer uso del apartado de "Software y Drivers" o algo así.
+
+## Pop_OS!
+Haz uso de la imagen que proporcionan con la edición de Nvidia.
+
+## Fedora
+Asegúrate de usar el último kernel de Linux, poniendo el siguiente comando y reiniciando:
+```bash
+sudo dnf update -y # and reboot if you are not on the latest kernel
+```
+Ahora, abre dos terminales. En la primera inserta lo siguiente para que se instalen los controladores:
+```bash
+sudo dnf install akmod-nvidia # rhel/centos users can use kmod-nvidia instead
+sudo dnf install xorg-x11-drv-nvidia-cuda #optional for cuda/nvdec/nvenc support
+```
+Y en la segunda inserta lo siguiente para reiniciar cuando se termine de instalar correctamente:
+```
+watch -g modinfo -F version nvidia; sleep 10; reboot
+```
+> 🛂 En la [documentación original en inglés](https://rpmfusion.org/Howto/NVIDIA#Current_GeForce.2FQuadro.2FTesla) se encuentra el motivo por el que se tienen que escribir todas estas órdenes.
+
+## Arch Linux 📝
+
+## Manjaro 📝
+Utiliza los ajustes de Manjaro para instalar los drivers desde aquí: tienes que seleccionar únicamente el driver no libre de nvidia (sólo el que pone Nvidia, ni prime, ni amd ni nada) y todos los drivers libres que aparecen de AMD.
+
+## Endeavour 📝
+> 💭 Creo haber leído que el propio sistema operativo tiene sus asistentes para instalarlo sin tener que tocar el teclado. Todavía tengo que probarlo. 🧙🏻
+
 
 # Casos raros
 > 📝 Mencionar los casos del brillo y otros
