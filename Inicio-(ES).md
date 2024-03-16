@@ -47,7 +47,8 @@ watch -g modinfo -F version nvidia; sleep 10; reboot
 ```
 > 🛂 En la [documentación original en inglés](https://rpmfusion.org/Howto/NVIDIA#Current_GeForce.2FQuadro.2FTesla) se encuentra el motivo por el que se tienen que escribir todas estas órdenes.
 
-## Arch Linux 📝
+## Arch Linux 🚨
+Si utilizas el script de archinstall oficial, selecciona nvidia (privativo).
 
 ## Manjaro 📝
 Utiliza los ajustes de Manjaro para instalar los drivers desde aquí: tienes que seleccionar únicamente el driver no libre de nvidia (sólo el que pone Nvidia, ni prime, ni amd ni nada) y todos los drivers libres que aparecen de AMD.
@@ -68,8 +69,8 @@ A día de hoy, usando el kernel 6.6 en adelante, no debería ocurrir este proble
 - [cszach/linux-on-lenovo-legion#Brightness](https://github.com/cszach/linux-on-lenovo-legion?tab=readme-ov-file#brightness)
 - [antony-jr/lenovo-legion5-15arh05-scripts/AMDGPUFIX](https://github.com/antony-jr/lenovo-legion5-15arh05-scripts/tree/main/AMDGPUFIX)
 
-# Casos raros
-En los siguientes repositorios que pongo, hay algunos casos extra que convendría revisar:
+# Casos raros y más documentación
+En los siguientes repositorios que pongo, hay algunos casos extra que convendría revisar, y aprovecho para mencionar que son buenísimos recursos que me han ayudado a lo largo de los años a instalar Linux:
 - https://github.com/cszach/linux-on-lenovo-legion
 - https://github.com/wottreng/Linux-Mint-on-Lenovo-Legion-5
 - https://github.com/antony-jr/lenovo-legion5-15arh05-scripts
