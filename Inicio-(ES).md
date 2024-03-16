@@ -18,11 +18,12 @@ $$\textit{Una guía unificada de instalación y trucos usado para instalar Linux
 - Voy a tratar de hacer que se ría mientras realiza todo este proceso.
 
 # Vamos a ello
-Si estás leyendo esta publicación, estoy casi seguro que tienes experiencia utilizando ordenadores, así que entiendo que no hace falta que te explique cómo poner una imagen de un sistema Linux en un pendrive e instalarlo en un ordenador. El sistema de instalación es el mismo que en un ordenador normal, salvo que, como recomendación, arranques el ordenador y realices la instalación haciendo uso del "modo híbrido" para los recursos gráficos; en el "modo discreto" va a funcionar también, pero es muy probable que cuando acabes la instalación falten controladores de la tarjeta gráfica integrada. 
+Si estás leyendo esta publicación, estoy casi seguro que tienes experiencia utilizando ordenadores, así que entiendo que no hace falta que te explique cómo poner una imagen de un sistema Linux en un pendrive e instalarlo en un ordenador. El sistema de instalación es el mismo que en un ordenador normal, salvo que, como recomendación, arranques el ordenador y realices la instalación haciendo uso del "modo híbrido" para los recursos gráficos; en el "modo discreto" va a funcionar también, pero es muy probable que cuando acabes la instalación falten controladores de la tarjeta gráfica integrada. También hay que desactivar el arranque seguro y el inicio rápido si también usas Windows y quieres mirar sus particiones desde Linux.
 
 # ¿Por qué el vídeo de la pantalla externa está convulsionando?
 > 📝 Hace falta instalar los controladores que dan envidia.
-Hasta que no se instalan los controladores envidiosos, la pantalla va a hacer cosas raras. Te recomiendo que instales los controladores no libres. Voy a mostrar cómo se instalan en los sistemas que suelo utilizar:
+Hasta que no se instalan los controladores envidiosos, la pantalla va a hacer cosas raras. Te recomiendo que instales los controladores no libres. Voy a mostrar cómo se instalan en los sistemas que suelo utilizar. 
+> 🚨 ¡Ah!, por cierto: X11 funciona mejor para seleccionar el controlador que quieres utilizar y para pantallas con diferentes tasas de refresco.
 
 ## Ubuntu 🚨
 Si la memoria no me falla, se tiene que hacer uso del apartado de "Software y Drivers" o algo así.
@@ -54,6 +55,18 @@ Utiliza los ajustes de Manjaro para instalar los drivers desde aquí: tienes que
 ## Endeavour 📝
 > 💭 Creo haber leído que el propio sistema operativo tiene sus asistentes para instalarlo sin tener que tocar el teclado. Todavía tengo que probarlo. 🧙🏻
 
+# Echo de menos Lenovo Vantage / Lenovo Legion Toolkit... y otros programas
+Consulta las siguientes guías:
+- Para limitar la carga de la batería:
+   - https://github.com/cszach/linux-on-lenovo-legion?tab=readme-ov-file#battery-conservation-mode
+   - https://github.com/cszach/linux-on-lenovo-legion/blob/main/src/battery-conservation
+- [Software para personalizar la iluminación del teclado](https://github.com/4JX/L5P-Keyboard-RGB)
+- [Software para modificar las curvas de velocidad del ventilador](https://github.com/johnfanv2/LenovoLegionLinux)
+
+# El brillo de la pantalla interna no cambia cuando intento bajar la intensidad.
+A día de hoy, usando el kernel 6.6 en adelante, no debería ocurrir este problema. En cualquier caso, el problema se debería solucionar actualizando el kernel del ordenador. Si no es posible, hago referencia a las siguientes guías:
+- [cszach/linux-on-lenovo-legion#Brightness](https://github.com/cszach/linux-on-lenovo-legion?tab=readme-ov-file#brightness)
+- [antony-jr/lenovo-legion5-15arh05-scripts/AMDGPUFIX](https://github.com/antony-jr/lenovo-legion5-15arh05-scripts/tree/main/AMDGPUFIX)
 
 # Casos raros
 > 📝 Mencionar los casos del brillo y otros
