@@ -69,4 +69,7 @@ A día de hoy, usando el kernel 6.6 en adelante, no debería ocurrir este proble
 - [antony-jr/lenovo-legion5-15arh05-scripts/AMDGPUFIX](https://github.com/antony-jr/lenovo-legion5-15arh05-scripts/tree/main/AMDGPUFIX)
 
 # Casos raros
-> 📝 Mencionar los casos del brillo y otros
+En los siguientes repositorios que pongo, hay algunos casos extra que convendría revisar:
+- https://github.com/cszach/linux-on-lenovo-legion
+- https://github.com/wottreng/Linux-Mint-on-Lenovo-Legion-5
+- https://github.com/antony-jr/lenovo-legion5-15arh05-scripts
