@@ -51,10 +51,10 @@ watch -g modinfo -F version nvidia; sleep 10; reboot
 ## Arch Linux 🚨
 Si utilizas el script de archinstall oficial, selecciona nvidia (privativo).
 
-## Manjaro 📝
+## Manjaro
 Utiliza los ajustes de Manjaro para instalar los drivers desde aquí: tienes que seleccionar únicamente el driver no libre de nvidia (sólo el que pone Nvidia, ni prime, ni amd ni nada) y todos los drivers libres que aparecen de AMD.
 
-## Endeavour 📝
+## Endeavour
 Este sistema operativo tiene un script/asistente (que por lo menos yo he tenido que descargar desde yay) instalar los controladores de Nvidia. Simplemente hay que poner en la terminal `nvidia-inst` y automáticamente se instalan todos los controladores. 🧙🏻
 
 # Echo de menos Lenovo Vantage / Lenovo Legion Toolkit... y otros programas
