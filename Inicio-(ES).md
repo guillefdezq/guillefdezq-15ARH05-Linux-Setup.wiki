@@ -24,7 +24,7 @@ Si estás leyendo esta publicación, estoy casi seguro que tienes experiencia ut
 # ¿Por qué el vídeo de la pantalla externa está convulsionando?
 > 📝 Hace falta instalar los controladores que dan envidia.
 Hasta que no se instalan los controladores envidiosos, la pantalla va a hacer cosas raras. Te recomiendo que instales los controladores no libres. Voy a mostrar cómo se instalan en los sistemas que suelo utilizar. 
-> 🚨 ¡Ah!, por cierto: X11 funciona mejor para seleccionar el controlador que quieres utilizar y para pantallas con diferentes tasas de refresco.
+> 🚨 ¡Ah!, por cierto: X11 funciona mejor para seleccionar el controlador que quieres utilizar y para pantallas con diferentes tasas de refresco. También recomiendo asegurarte de que se ha activado con `envycontrol -q` que realmente se está en modo `hybrid` y reiniciar un par de veces hasta que la pantalla externa funcione.
 
 ## Ubuntu 🚨
 Si la memoria no me falla, se tiene que hacer uso del apartado de "Software y Drivers" o algo así.
@@ -55,7 +55,7 @@ Si utilizas el script de archinstall oficial, selecciona nvidia (privativo).
 Utiliza los ajustes de Manjaro para instalar los drivers desde aquí: tienes que seleccionar únicamente el driver no libre de nvidia (sólo el que pone Nvidia, ni prime, ni amd ni nada) y todos los drivers libres que aparecen de AMD.
 
 ## Endeavour 📝
-> 💭 Creo haber leído que el propio sistema operativo tiene sus asistentes para instalarlo sin tener que tocar el teclado. Todavía tengo que probarlo. 🧙🏻
+Este sistema operativo tiene un script/asistente (que por lo menos yo he tenido que descargar desde yay) instalar los controladores de Nvidia. Simplemente hay que poner en la terminal `nvidia-inst` y automáticamente se instalan todos los controladores. 🧙🏻
 
 # Echo de menos Lenovo Vantage / Lenovo Legion Toolkit... y otros programas
 Consulta las siguientes guías:
