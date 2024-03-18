@@ -12,4 +12,6 @@ pacman -S --needed git base-devel && git clone https://aur.archlinux.org/yay.git
   - envycontrol
   - pamac-full & pamac-all (it's one of them, but I'm lazy to figure it out)
   - ibus-pinyin (yeah, I know a little of Chinese)
-  - touchegg (for the X11 gestures extension): `yay -S touchegg ; sudo systemctl enable --now touchegg`
+  - touchegg (for the X11 gestures extension): 
+```bash
+yay -S touchegg ; sudo systemctl enable --now touchegg```
