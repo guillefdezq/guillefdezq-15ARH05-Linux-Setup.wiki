@@ -23,6 +23,7 @@ blacklist snd_pcsp
   - envycontrol
   - pamac-full & pamac-all (it's one of them, but I'm lazy to figure it out)
   - ibus-pinyin (yeah, I know a little of Chinese)
-  - touchegg (for the X11 gestures extension): 
+  - ntfs-3g drivers for NTFS partitions
+  - touchegg (for the X11 gestures extension)
 ```bash
 yay -S ibus-pinyin touchegg ; sudo systemctl enable --now touchegg```
