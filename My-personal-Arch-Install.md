@@ -25,5 +25,6 @@ blacklist snd_pcsp
   - ibus-pinyin (yeah, I know a little of Chinese)
   - ntfs-3g drivers for NTFS partitions
   - touchegg (for the X11 gestures extension)
+  - timeshift (for keeping a backup in case I mess up; this is a real life saver, I'm not joking)
 ```bash
 yay -S ibus-pinyin touchegg ; sudo systemctl enable --now touchegg```
