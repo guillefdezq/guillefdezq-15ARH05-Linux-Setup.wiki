@@ -1,8 +1,12 @@
 Just for the record, I: 
+- Download the ArchLinux ISO and execute the commands from this reference so the USB doesn't beep when booting up:
+  - https://wiki.archlinux.org/title/PC_speaker#Arch_Linux_live_ISO
+  - `cat archlinux.iso | perl -pe 's/^play (([0-9]+ ?)+)/#lay \1/g' > archlinux-nobeep.iso`
 - use Arch Install script with both boot and root partitions loaded up so the script can auto setup it.
 - use the templates/options:
   - Desktop > GNOME
   - Nvidia (Propietary)
+    - Note: in theory, you can make sure if you installed everything right if you got these packages: `nvidia nvidia-utils nvidia-settings`
   - PipeWire
 - Quick install *yay*:
 ```bash
@@ -20,7 +24,7 @@ blacklist pcspkr
 blacklist snd_pcsp
 ```
 - Install the packages:
-  - envycontrol
+  - [envycontrol](https://github.com/bayasdev/envycontrol) or [optimus-manager](https://github.com/Askannz/optimus-manager)
   - pamac-full & pamac-all (it's one of them, but I'm lazy to figure it out)
   - ibus-pinyin (yeah, I know a little of Chinese)
   - ntfs-3g drivers for NTFS partitions
