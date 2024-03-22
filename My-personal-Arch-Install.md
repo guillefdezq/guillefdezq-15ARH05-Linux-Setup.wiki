@@ -6,6 +6,7 @@ Just for the record, I:
 - use the templates/options:
   - Desktop > GNOME
   - Nvidia (Propietary)
+    - This doesn't really seem to work. Next setup, I'll try to install with "All open-source" and then install the `nvidia-beta` package, as it apparently works with ffmpeg for the h264_nvenc codec. (this sentence is not gramatically correct, but I know what I'm saying)
     - Note: in theory, you can make sure if you installed everything right if you got these packages: `nvidia nvidia-utils nvidia-settings`
   - PipeWire
 - Quick install *yay*:
