@@ -18,7 +18,11 @@ pacman -S --needed git base-devel && git clone https://aur.archlinux.org/yay.git
 ```bash
 sudo systemctl enable --now bluetooth
 ```
-- Disable annoying beeps on TTY:
+- Disable annoying beeps on TTY (prefer use the oneliner):
+```bash
+echo -e "blacklist pcspkr\nblacklist snd_pcsp" > sudo /etc/modprobe.d/nobeep.conf
+```
+
 ```bash
 sudo nano /etc/modprobe.d/nobeep.conf
 # Inside nano:
