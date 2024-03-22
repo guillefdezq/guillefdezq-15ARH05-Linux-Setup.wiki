@@ -31,7 +31,7 @@ blacklist snd_pcsp
 ```
 - Install the packages:
   - [envycontrol](https://github.com/bayasdev/envycontrol) or [optimus-manager](https://github.com/Askannz/optimus-manager)
-  - pamac-full & pamac-all (it's one of them, but I'm lazy to figure it out)
+  - pamac-full & pamac-all (it's ~one of them~ the second one, but I'm lazy to figure it out)
   - ibus-pinyin (yeah, I know a little of Chinese) and also fonts for Chinese display `noto-fonts noto-fonts-cjk noto-fonts-emoji noto-fonts-extra` (about [Noto](https://fonts.google.com/noto))
   - ntfs-3g drivers for NTFS partitions
   - touchegg (for the X11 gestures extension)
