@@ -34,7 +34,5 @@ blacklist snd_pcsp
   - Microsoft Edge (yeah, I still need to get rid of this browser; again, I'm lazy)
   - Extensions Manager* (idk why it isn't included by default on the GNOME package)
 ```bash
-yay -S envycontrol pamac-all ibus-pinyin ntfs-3g touchegg timeshift
-flatpak install app/com.microsoft.Edge/x86_64/stable
-flatpak install flathub com.mattjakeman.ExtensionManager
+yay -S envycontrol pamac-all ibus-pinyin ntfs-3g touchegg timeshift extension-manager microsoft-edge-stable-bin --noconfirm
 ```
