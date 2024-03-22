@@ -38,6 +38,11 @@ blacklist snd_pcsp
   - timeshift (for keeping a backup in case I mess up; this is a real life saver, I'm not joking)
   - Microsoft Edge (yeah, I still need to get rid of this browser; again, I'm lazy)
   - Extensions Manager* (idk why it isn't included by default on the GNOME package)
+  - Some CLI tools I always use & find useful:
+    - `btop`: a pretty htop/top alternative with a beautiful user interface.
+    - `fzf`: quick search everything in your file system.
+    - `ncdu`: a ncurses disk utility.
+    - `vim`: well, I don't like the standard vi.
 ```bash
-yay -S envycontrol pamac-all ibus-pinyin ntfs-3g touchegg timeshift extension-manager microsoft-edge-stable-bin noto-fonts noto-fonts-cjk noto-fonts-emoji noto-fonts-extra --noconfirm
+yay -S envycontrol pamac-all ibus-pinyin ntfs-3g touchegg timeshift extension-manager microsoft-edge-stable-bin noto-fonts noto-fonts-cjk noto-fonts-emoji noto-fonts-extra btop fzf ncdu vim --noconfirm
 ```
