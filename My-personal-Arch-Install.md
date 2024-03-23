@@ -43,6 +43,8 @@ blacklist snd_pcsp
     - `fzf`: quick search everything in your file system.
     - `ncdu`: a ncurses disk utility.
     - `vim`: well, I don't like the standard vi.
+    - `yt-dlp`: for downloading yt videos and others
+  - Other things: `dccutil xournalpp dropbox megasync okular cpupower cpupower-gui`
 ```bash
 yay -S envycontrol pamac-all ibus-pinyin ntfs-3g touchegg timeshift extension-manager microsoft-edge-stable-bin noto-fonts noto-fonts-cjk noto-fonts-emoji noto-fonts-extra btop fzf ncdu vim --noconfirm
 ```
