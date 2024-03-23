@@ -11,7 +11,7 @@ Just for the record, I:
     - Note: in theory, you can make sure if you installed everything right if you got these packages: `nvidia nvidia-utils nvidia-settings`
   - PipeWire
 
-> From here, better use the [post install script]().
+> From here, better use the [post install script](https://github.com/lucidtyper/LucidTypist-s-15ARH05-Linux-Guide/blob/main/ArchPostInstall.sh).
 
 - Quick install *yay*:
 ```bash
