@@ -10,6 +10,9 @@ Just for the record, I:
       - Follow indications on [the Arch wiki](https://wiki.archlinux.org/title/NVIDIA#Installation)
     - Note: in theory, you can make sure if you installed everything right if you got these packages: `nvidia nvidia-utils nvidia-settings`
   - PipeWire
+
+> From here, better use the [post install script]().
+
 - Quick install *yay*:
 ```bash
 pacman -S --needed git base-devel && git clone https://aur.archlinux.org/yay.git && cd yay && makepkg -si # copied from https://github.com/Jguer/yay
@@ -35,7 +38,7 @@ blacklist snd_pcsp
   - ibus-pinyin (yeah, I know a little of Chinese) and also fonts for Chinese display `noto-fonts noto-fonts-cjk noto-fonts-emoji noto-fonts-extra` (about [Noto](https://fonts.google.com/noto))
   - ntfs-3g drivers for NTFS partitions
   - touchegg (for the X11 gestures extension)
-  - timeshift (for keeping a backup in case I mess up; this is a real life saver, I'm not joking)
+  - timeshift (for keeping a backup in case I mess up; this is a real life saver, I'm not joking, remember to enable cronie)
   - Microsoft Edge (yeah, I still need to get rid of this browser; again, I'm lazy)
   - Extensions Manager* (idk why it isn't included by default on the GNOME package)
   - Some CLI tools I always use & find useful:
