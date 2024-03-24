@@ -35,7 +35,7 @@ blacklist snd_pcsp
 - Install the packages:
   - [envycontrol](https://github.com/bayasdev/envycontrol) or [optimus-manager](https://github.com/Askannz/optimus-manager)
   - pamac-full & pamac-all (it's ~one of them~ the second one, but I'm lazy to figure it out)
-  - ibus-pinyin (yeah, I know a little of Chinese) and also fonts for Chinese display `noto-fonts noto-fonts-cjk noto-fonts-emoji noto-fonts-extra` (about [Noto](https://fonts.google.com/noto))
+  - ibus-libpinyin (yeah, I know a little of Chinese) and also fonts for Chinese display `noto-fonts noto-fonts-cjk noto-fonts-emoji noto-fonts-extra` (about [Noto](https://fonts.google.com/noto))
   - ntfs-3g drivers for NTFS partitions
   - touchegg (for the X11 gestures extension)
   - timeshift (for keeping a backup in case I mess up; this is a real life saver, I'm not joking, remember to enable cronie)
@@ -49,5 +49,5 @@ blacklist snd_pcsp
     - `yt-dlp`: for downloading yt videos and others
   - Other things: `dccutil xournalpp dropbox megasync okular cpupower cpupower-gui`
 ```bash
-yay -S envycontrol pamac-all ibus-pinyin ntfs-3g touchegg timeshift extension-manager microsoft-edge-stable-bin noto-fonts noto-fonts-cjk noto-fonts-emoji noto-fonts-extra btop fzf ncdu vim --noconfirm
+yay -S envycontrol pamac-all ibus-libpinyin ntfs-3g touchegg timeshift extension-manager microsoft-edge-stable-bin noto-fonts noto-fonts-cjk noto-fonts-emoji noto-fonts-extra btop fzf ncdu vim --noconfirm
 ```
