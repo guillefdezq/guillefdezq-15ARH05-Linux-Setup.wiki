@@ -38,27 +38,19 @@ sudo dnf group upgrade --with-optional Multimedia # append in case of conflicts:
 
 # Favourite extensions:
 - 'GPU profile selector' by lori_more
-  - Extension ID: GPU_profile_selector@lorenzo9904.gmail.com
 - 'Brightness control using ddcutil' by themightydeity
-  - Extension ID: display-brightness-ddcutil@themightydeity.github.com
 - 'X11 Gestures' by JoseExposito
-  - Extension ID: x11gestures@joseexposito.github.io
 - 'Logo Menu' by Aryan Kaushik
-  - Extension ID: logomenu@aryan_k
 - 'Wiggle' by mechtifs
-  - Extension ID: wiggle@mechtifs
 - 'Caffeine' by eon
-  - Extension ID: caffeine@patapon.info
 - 'User Theme X' by grroot
-  - Extension ID: user-theme-x@tuberry.github.io
 - 'Tiling Assistant' by Leleat
-  - Extension ID: tiling-assistant@leleat-on-github
 - 'User Themes' by fmuellner
-  - Extension ID: user-theme@gnome-shell-extensions.gcampax.github.com
 - 'AppIndicator and KStatusNotifierItem Support' by 3v1n0
-  - Extension ID: appindicatorsupport@rgcjonas.gmail.com
 - 'No a11y' by popov895
-  - Extension ID: noa11y@popov895.ukr.net
+- 'Steal my focus window'
+- 'Battery time'
+- 'Battery Usage Wattmeter'
 
 # Lenovo Legion custom drivers
 ```bash
